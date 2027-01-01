@@ -10,8 +10,8 @@
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#faf6f0" />
     <link rel="icon" type="image/png" href="/circle-of-safe/logo.png" />
-    <script type="module" crossorigin src="/circle-of-safe/assets/index-CNPzGiOW.js"></script>
-    <link rel="stylesheet" crossorigin href="/circle-of-safe/assets/index-4ukv_4T2.css">
+    <script type="module" crossorigin src="/circle-of-safe/assets/index-BhQgDh-S.js"></script>
+    <link rel="stylesheet" crossorigin href="/circle-of-safe/assets/index-ba5-ic-c.css">
   </head>
   <body>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
@@ -90,7 +90,8 @@
           <div class="body">
             <h2>From Instagram</h2>
             <div class="posts" data-instagram-posts></div>
-            <p><a data-instagram-link rel="noopener" target="_blank">Follow @circle_of_safe on Instagram</a></p>
+            <p class="posts-count" data-posts-count></p>
+            <p><a class="follow" data-instagram-link rel="noopener" target="_blank">Follow @circle_of_safe on Instagram</a></p>
           </div>
         </div>
       </section>
@@ -102,9 +103,9 @@
             <h2>Get involved</h2>
             <form id="involve-form" class="form-card" novalidate>
               <label for="f-name">Name (required)</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required />
+              <input id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" required />
               <label for="f-contact">Phone or email (optional)</label>
-              <input id="f-contact" name="contact" type="text" autocomplete="email" />
+              <input id="f-contact" name="contact" type="text" autocomplete="email" autocapitalize="none" spellcheck="false" enterkeyhint="next" />
               <label for="f-message">Message (required)</label>
               <textarea id="f-message" name="message" rows="5" required></textarea>
               <p class="hint" data-hint role="status">Fill in your name and a message to enable Email and WhatsApp.</p>
@@ -119,6 +120,8 @@
         </div>
       </section>
     </main>
+
+    <div class="bottom-bar" data-bottom-bar><a class="button" href="#involve">Get involved</a></div>
 
     <footer class="site-footer">
       <div class="container">
